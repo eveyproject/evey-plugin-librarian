@@ -2,7 +2,7 @@
 
 **Tidy up your Evey library: find the films you have twice and keep the best copy, see the episodes your series miss, request the films your sagas lack, and empty the trash when you are sure.**
 
-![The Librarian page: every duplicate with its quality, size and file, the best copy marked](docs/admin-page.webp)
+![The Librarian page: four tabs with their counts, every duplicate with its quality, size and file, the best copy marked](docs/admin-page.webp)
 
 ## What it does
 
@@ -27,6 +27,10 @@
 ![The Incomplete sagas tab: the released films each started saga lacks](docs/sagas.webp)
 
 ![The Missing episodes tab: the aired episodes each series lacks, season by season](docs/episodes.webp)
+
+![A series kept in two folders: each entry with its folder, seasons, episodes and size, and Merge here](docs/merge.webp)
+
+![The Trash tab: each file with its poster, where it came from, why it is there and who sent it](docs/trash.webp)
 
 ## Install
 
@@ -58,6 +62,10 @@ Tick several groups, or *Select all*, and the bar above the list offers **Keep t
 Before anything moves, **Evey itself** shows what is about to go, from its own records: title, size, quality and file. You confirm or cancel there.
 
 ![Evey's own confirmation, before anything moves](docs/trash-confirm.webp)
+
+A series kept in two folders shows both entries with *Merge here* on each: click it on the folder to keep. Evey then shows, from its own plan, every file that will move and the name it will have, and the episodes that will stay where they are and why.
+
+![Evey's own confirmation before a merge: the emptied entry, the receiving one, and each file with where it goes](docs/merge-confirm.webp)
 
 After the move, a report at the top of the tab says what went to the trash and what did not, with the reason, and offers **Undo**.
 
