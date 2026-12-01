@@ -1,14 +1,20 @@
 {
   "name": "evey-plugin-librarian",
-  "version": "1.2.0",
+  "version": "1.4.0",
   "private": true,
   "scripts": {
-    "test": "node --test tests/scan.test.mjs"
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test \"tests/*.test.mjs\"",
+    "perf": "npm run build && node scripts/perf.mjs"
   },
   "dependencies": {
     "@grpc/grpc-js": "^1.14.4",
     "@grpc/proto-loader": "^0.8.1"
   },
-  "comment": "The two front modules (dist/admin.js, dist/library.js) are hand-written dependency-free IIFEs - no build step at all. Only the nodejs lifecycle stub (main.js) needs runtime deps, so only @grpc ships in node_modules.",
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "jsdom": "28.1.0"
+  },
+  "comment": "The front module (dist/admin.js) is bundled from src/ by esbuild, a dev tool: nothing of it ships. Only the nodejs lifecycle stub (main.js) needs runtime deps, so only @grpc ships in node_modules.",
   "license": "MIT"
 }
