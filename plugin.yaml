@@ -1,9 +1,9 @@
 name: librarian
 display_name: Librarian
 kind: plugin
-version: 1.2.0
-min_evey_version: "0.1.16"
-description: "Library housekeeping - finds probable duplicates (same title twice, wasted disk) and holes in numbered sagas (you keep Rocky II and III but Rocky is missing). An admin page lists every finding with each copy's quality, size, file path and a link to it, marks the best copy, and offers the spares to the library trash; each library page shows its own findings. It never deletes a file: a move to the trash goes through Evey's own confirmation."
+version: 1.4.0
+min_evey_version: "0.1.18"
+description: "Library housekeeping for administrators - an admin page with four tabs: duplicates (each copy's quality, size, file path and a link to it, the best copy marked or the one you choose to keep, the spares offered to the library trash, one group or many at once; a series split over several folders can be merged into one), incomplete sagas (the missing films can be requested) and missing episodes, the last two worked out by Evey from TMDB, and the trash (restore files, delete them for good, empty it). Every finding links to its TMDB and IMDb page. The plugin never touches a file itself: every move to the trash, every merge and every deletion goes through Evey's own confirmation."
 author: Evey project
 language: nodejs
 entrypoint: node main.js
@@ -12,10 +12,10 @@ permissions:
   - prefs
   - media.files
   - media.trash
+  - media.request
+  - media.merge
   - media.gaps
 web_root: dist
 frontend:
   - slot: admin.nav
     src: dist/admin.js
-  - slot: library.sidebar
-    src: dist/library.js

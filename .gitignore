@@ -1,5 +1,7 @@
 node_modules/
 out/
+# Built from src/ by `npm run build`; a release zip is always built from the sources.
+dist/
 cosign.pub
 cosign.key
 *.sig
